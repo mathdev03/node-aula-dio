@@ -1,0 +1,20 @@
+{
+  "name": "getting_started_node",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": {
+    "index": "node src/index.js",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [
+    "Aula",
+    "NodeJS",
+    "getting started"
+  ],
+  "author": "Matheus Yuji",
+  "license": "ISC",
+  "description": "Uma aplicação de estudo ao nodejs",
+  "dependencies": {
+    "express": "^5.2.1"
+  }
+}
